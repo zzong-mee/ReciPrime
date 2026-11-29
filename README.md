@@ -44,8 +44,12 @@ The name ReciPrime combines **Recipe** with the mathematical prime symbol (′),
 | Enchanted Golden Apple | 1 | Shaped |
 | Totem of Undying | 1 | Shaped |
 | Elytra | 1 | Shaped |
+| Blaze Rod | 1 | Shaped |
+| Wither Skeleton Skull | 1 | Shaped |
+| Shroomlight | 1 | Shaped (either fungus) |
+| Gilded Blackstone | 1 | Shaped |
 
-Seven crafting recipes are available for six vanilla items.
+Eleven crafting recipes are available for ten vanilla items.
 
 ### Recipe previews
 
@@ -82,11 +86,46 @@ Seven crafting recipes are available for six vanilla items.
   </tr>
 </table>
 
+### Nether Expansion (v2.1.0)
+
+Four additional crafting recipes expand the use of Nether resources.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <b>Blaze Rod</b><br>
+      <img src="docs/images/recipes/blaze_rod.png" alt="Blaze Rod recipe" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <b>Wither Skeleton Skull</b><br>
+      <img src="docs/images/recipes/wither_skeleton_skull.png" alt="Wither Skeleton Skull recipe" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <b>Shroomlight (Crimson Fungus)</b><br>
+      <img src="docs/images/recipes/shroomlight_crimson.png" alt="Shroomlight recipe with Crimson Fungus" width="100%">
+    </td>
+    <td align="center" valign="top">
+      <b>Shroomlight (Warped Fungus)</b><br>
+      <img src="docs/images/recipes/shroomlight_warped.png" alt="Shroomlight recipe with Warped Fungus" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <b>Gilded Blackstone</b><br>
+      <img src="docs/images/recipes/gilded_blackstone.png" alt="Gilded Blackstone recipe" width="50%">
+    </td>
+  </tr>
+</table>
+
+Crimson Fungus and Warped Fungus can be used interchangeably or mixed in the Shroomlight recipe.
+
 ## Compatibility
 
 > **Breaking changes:** The mod ID has changed from `sulfur_gunpowder` to `reciprime`. Previous custom items have been removed, and automatic migration is not provided. Back up existing worlds before upgrading.
 
-Single-player functionality has been tested. Dedicated server and multiplayer compatibility have not been verified for v2.0.0.
+Single-player functionality has been tested. Dedicated server and multiplayer compatibility have not been verified for v2.1.0.
 
 ## Requirements
 
@@ -102,7 +141,7 @@ Single-player functionality has been tested. Dedicated server and multiplayer co
 
 1. Install a compatible **Fabric Loader** for Minecraft 26.3.
 2. Install **Fabric API**.
-3. Download `ReciPrime-2.0.0.jar` from [GitHub Releases](https://github.com/zzong-mee/ReciPrime/releases).
+3. Download `ReciPrime-2.1.0.jar` from [GitHub Releases](https://github.com/zzong-mee/ReciPrime/releases).
 4. Put the mod JAR and Fabric API in the `mods` directory **on both the client and server**.
 5. Start Minecraft or the dedicated server with Fabric.
 
@@ -128,6 +167,7 @@ The compiled mod JAR is written to `build/libs/`.
 
 - **v1.0.0** is the first stable release, published under the former Sulfur Gunpowder name.
 - **v2.0.0** introduces the ReciPrime identity and vanilla-only crafting recipes.
+- **v2.1.0** expands Nether crafting with four additional recipes.
 - Previous releases and their changes are documented in [CHANGELOG.md](CHANGELOG.md).
 - View downloadable versions on the [Releases page](https://github.com/zzong-mee/ReciPrime/releases).
 

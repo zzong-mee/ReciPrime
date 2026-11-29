@@ -44,8 +44,12 @@ ReciPrime이라는 이름은 조합법을 뜻하는 **Recipe**와 수학의 프�
 | 마법이 부여된 황금 사과 | 1개 | 정형 |
 | 불사의 토템 | 1개 | 정형 |
 | 겉날개 | 1개 | 정형 |
+| 블레이즈 막대 | 1개 | 정형 |
+| 위더 스켈레톤 해골 | 1개 | 정형 |
+| 버섯불 | 1개 | 정형 (두 종류의 균 사용 가능) |
+| 금이 박힌 흑암 | 1개 | 정형 |
 
-바닐라 아이템 6종에 대한 총 7개의 조합법을 제공합니다.
+바닐라 아이템 10종에 대한 총 11개의 조합법을 제공합니다.
 
 ### 조합법 미리보기
 
@@ -82,11 +86,46 @@ ReciPrime이라는 이름은 조합법을 뜻하는 **Recipe**와 수학의 프�
   </tr>
 </table>
 
+### 네더 확장 (v2.1.0)
+
+네더 자원의 활용도를 높이는 4개의 신규 조합법을 제공합니다.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <b>블레이즈 막대</b><br>
+      <img src="docs/images/recipes/blaze_rod.png" alt="블레이즈 막대 조합법" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <b>위더 스켈레톤 해골</b><br>
+      <img src="docs/images/recipes/wither_skeleton_skull.png" alt="위더 스켈레톤 해골 조합법" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <b>버섯불 (진홍빛 균)</b><br>
+      <img src="docs/images/recipes/shroomlight_crimson.png" alt="진홍빛 균을 사용하는 버섯불 조합법" width="100%">
+    </td>
+    <td align="center" valign="top">
+      <b>버섯불 (뒤틀린 균)</b><br>
+      <img src="docs/images/recipes/shroomlight_warped.png" alt="뒤틀린 균을 사용하는 버섯불 조합법" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <b>금이 박힌 흑암</b><br>
+      <img src="docs/images/recipes/gilded_blackstone.png" alt="금이 박힌 흑암 조합법" width="50%">
+    </td>
+  </tr>
+</table>
+
+버섯불 조합법에서는 진홍빛 균과 뒤틀린 균을 자유롭게 대체하거나 혼합하여 사용할 수 있습니다.
+
 ## 호환성
 
 > **호환성 주의:** 모드 ID가 `sulfur_gunpowder`에서 `reciprime`으로 변경되었습니다. 이전 버전의 커스텀 아이템은 제거되었으며 자동 마이그레이션을 지원하지 않습니다. 업데이트 전 기존 월드를 백업하세요.
 
-싱글플레이 기능 테스트를 완료했습니다. v2.0.0의 전용 서버 및 멀티플레이 호환성은 아직 검증하지 않았습니다.
+싱글플레이 기능 테스트를 완료했습니다. v2.1.0의 전용 서버 및 멀티플레이 호환성은 아직 검증하지 않았습니다.
 
 ## 설치 요구 사항
 
@@ -102,7 +141,7 @@ ReciPrime이라는 이름은 조합법을 뜻하는 **Recipe**와 수학의 프�
 
 1. Minecraft 26.3용 **Fabric Loader**를 설치합니다.
 2. **Fabric API**를 설치합니다.
-3. [GitHub Releases](https://github.com/zzong-mee/ReciPrime/releases)에서 `ReciPrime-2.0.0.jar`를 다운로드합니다.
+3. [GitHub Releases](https://github.com/zzong-mee/ReciPrime/releases)에서 `ReciPrime-2.1.0.jar`를 다운로드합니다.
 4. 서버와 클라이언트 **양쪽**의 `mods` 폴더에 모드 JAR와 Fabric API를 넣습니다.
 5. Fabric 환경에서 마인크래프트 또는 전용 서버를 실행합니다.
 
@@ -128,6 +167,7 @@ gradlew.bat build
 
 - **v1.0.0**은 Sulfur Gunpowder라는 이름으로 출시된 최초 정식 안정 버전입니다.
 - **v2.0.0**에서는 ReciPrime으로 브랜드를 변경하고 바닐라 아이템 중심의 조합법을 제공합니다.
+- **v2.1.0**에서는 네더 확장을 통해 4개의 신규 조합법을 제공합니다.
 - 이전 버전의 개발 이력은 [CHANGELOG.md](CHANGELOG.md)에 정리되어 있습니다.
 - 배포된 버전은 [Releases 페이지](https://github.com/zzong-mee/ReciPrime/releases)에서 확인할 수 있습니다.
 

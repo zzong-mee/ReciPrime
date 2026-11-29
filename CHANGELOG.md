@@ -4,6 +4,39 @@ Release history for **ReciPrime** (formerly Sulfur Gunpowder). For downloadable 
 
 **ReciPrime**(구 Sulfur Gunpowder)의 버전별 변경 내역입니다. 배포 파일은 [GitHub Releases](https://github.com/zzong-mee/ReciPrime/releases)에서 다운로드할 수 있습니다.
 
+## v2.1.0 — Nether Expansion / 네더 확장
+
+### Added / 추가
+
+- Added Blaze Rod crafting.
+- Added Wither Skeleton Skull crafting.
+- Added Shroomlight crafting.
+- Added Gilded Blackstone crafting.
+- Added recipe book unlocks for all four new recipes.
+- Added the `reciprime:fungi` item tag, allowing Crimson Fungus and Warped Fungus to be used interchangeably or mixed.
+- 블레이즈 막대 조합법을 추가했습니다.
+- 위더 스켈레톤 해골 조합법을 추가했습니다.
+- 버섯불 조합법을 추가했습니다.
+- 금이 박힌 흑암 조합법을 추가했습니다.
+- 신규 조합법 4개의 레시피북 해금을 지원합니다.
+- 진홍빛 균과 뒤틀린 균의 대체 및 혼합 사용을 위한 `reciprime:fungi` 아이템 태그를 추가했습니다.
+
+### Changed / 변경
+
+- Expanded the total to eleven crafting recipes for ten vanilla items.
+- Updated the English and Korean READMEs with five new recipe screenshots.
+- Preserved existing vanilla recipes, resource drops, and ReciPrime recipes.
+- 바닐라 아이템 10종에 대한 총 11개의 조합법으로 확장했습니다.
+- 영문 및 한글 README에 신규 조합법 스크린샷 5장을 추가했습니다.
+- 기존 바닐라 조합법, 자원 드롭 및 ReciPrime 조합법을 유지했습니다.
+
+### Testing / 테스트
+
+- Local build and single-player testing completed.
+- Dedicated server and multiplayer compatibility have not been verified.
+- 로컬 빌드 및 싱글플레이 테스트를 완료했습니다.
+- 전용 서버 및 멀티플레이 호환성은 검증하지 않았습니다.
+
 ## v2.0.0 — From Vanilla to Prime
 
 ### Added / 추가

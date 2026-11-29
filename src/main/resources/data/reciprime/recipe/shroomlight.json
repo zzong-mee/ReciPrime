@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "building",
+    "pattern":  [
+                    " F ",
+                    "FLF",
+                    " F "
+                ],
+    "key":  {
+                "F":  "#reciprime:fungi",
+                "L":  "minecraft:glowstone"
+            },
+    "result":  {
+                   "id":  "minecraft:shroomlight",
+                   "count":  1
+               }
+}
