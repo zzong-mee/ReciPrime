@@ -1,0 +1,17 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "GGG",
+                    "GSG",
+                    "GGG"
+                ],
+    "key":  {
+                "S":  "minecraft:stick",
+                "G":  "minecraft:gold_ingot"
+            },
+    "result":  {
+                   "id":  "minecraft:blaze_rod",
+                   "count":  1
+               }
+}

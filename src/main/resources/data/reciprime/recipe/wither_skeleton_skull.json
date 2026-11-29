@@ -1,0 +1,19 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "CSC",
+                    "NBN",
+                    "CSC"
+                ],
+    "key":  {
+                "C":  "minecraft:coal_block",
+                "S":  "minecraft:soul_sand",
+                "B":  "minecraft:bone_block",
+                "N":  "minecraft:netherite_scrap"
+            },
+    "result":  {
+                   "id":  "minecraft:wither_skeleton_skull",
+                   "count":  1
+               }
+}
