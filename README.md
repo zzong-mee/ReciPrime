@@ -125,7 +125,7 @@ Crimson Fungus and Warped Fungus can be used interchangeably or mixed in the Shr
 
 > **Breaking changes:** The mod ID has changed from `sulfur_gunpowder` to `reciprime`. Previous custom items have been removed, and automatic migration is not provided. Back up existing worlds before upgrading.
 
-Single-player functionality has been tested. Dedicated server and multiplayer compatibility have not been verified for v2.1.0.
+Single-player and multiplayer functionality have been tested for v2.1.0.
 
 ## Requirements
 

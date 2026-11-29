@@ -32,10 +32,10 @@ Release history for **ReciPrime** (formerly Sulfur Gunpowder). For downloadable 
 
 ### Testing / 테스트
 
-- Local build and single-player testing completed.
-- Dedicated server and multiplayer compatibility have not been verified.
-- 로컬 빌드 및 싱글플레이 테스트를 완료했습니다.
-- 전용 서버 및 멀티플레이 호환성은 검증하지 않았습니다.
+- Local build completed successfully.
+- Single-player and multiplayer testing completed.
+- 로컬 빌드를 성공적으로 완료했습니다.
+- 싱글플레이 및 멀티플레이 테스트를 완료했습니다.
 
 ## v2.0.0 — From Vanilla to Prime
 
