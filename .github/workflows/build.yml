@@ -26,7 +26,7 @@ jobs:
         run: bash ./gradlew build --no-daemon
       - uses: actions/upload-artifact@v6
         with:
-          name: sulfur-gunpowder
+          name: ReciPrime
           path: |
             build/libs/*.jar
             !build/libs/*-sources.jar
