@@ -2,11 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "pattern": [
-    "SS",
-    "SS"
+    "SSS",
+    "SWS",
+    "SSS"
   ],
   "key": {
-    "S": "minecraft:snow_block"
+    "S": "minecraft:snow_block",
+    "W": "minecraft:water_bucket"
   },
   "result": {
     "id": "minecraft:ice",
