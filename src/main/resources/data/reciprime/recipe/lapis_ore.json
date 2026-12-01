@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " M ",
+    "MSM",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:lapis_block",
+    "S": "minecraft:stone"
+  },
+  "result": {
+    "id": "minecraft:lapis_ore",
+    "count": 1
+  }
+}

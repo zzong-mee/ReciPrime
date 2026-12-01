@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CWC",
+    "WSW",
+    "CWC"
+  ],
+  "key": {
+    "C": "minecraft:prismarine_crystals",
+    "W": "minecraft:yellow_wool",
+    "S": "minecraft:prismarine_shard"
+  },
+  "result": {
+    "id": "minecraft:sponge",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:dirt",
+    "#reciprime:mushrooms"
+  ],
+  "result": {
+    "id": "minecraft:mycelium",
+    "count": 1
+  }
+}

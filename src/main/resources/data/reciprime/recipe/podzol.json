@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:dirt",
+    "minecraft:spruce_sapling"
+  ],
+  "result": {
+    "id": "minecraft:podzol",
+    "count": 1
+  }
+}

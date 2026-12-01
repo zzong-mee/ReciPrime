@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " G ",
+    "GNG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "N": "minecraft:netherrack"
+  },
+  "result": {
+    "id": "minecraft:nether_gold_ore",
+    "count": 1
+  }
+}

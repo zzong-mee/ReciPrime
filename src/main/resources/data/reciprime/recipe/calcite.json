@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BCB",
+    "CQC",
+    "BCB"
+  ],
+  "key": {
+    "B": "minecraft:bone_meal",
+    "C": "minecraft:cobblestone",
+    "Q": "minecraft:quartz"
+  },
+  "result": {
+    "id": "minecraft:calcite",
+    "count": 4
+  }
+}

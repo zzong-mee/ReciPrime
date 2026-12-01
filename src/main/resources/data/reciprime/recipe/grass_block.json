@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:dirt",
+    "minecraft:short_grass"
+  ],
+  "result": {
+    "id": "minecraft:grass_block",
+    "count": 1
+  }
+}

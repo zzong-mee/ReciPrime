@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "MMM",
+    "MSM",
+    "MMM"
+  ],
+  "key": {
+    "M": "minecraft:raw_iron",
+    "S": "minecraft:stone"
+  },
+  "result": {
+    "id": "minecraft:iron_ore",
+    "count": 1
+  }
+}

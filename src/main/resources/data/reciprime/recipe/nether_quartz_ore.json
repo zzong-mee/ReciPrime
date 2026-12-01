@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "QQQ",
+    "QNQ",
+    "QQQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "N": "minecraft:netherrack"
+  },
+  "result": {
+    "id": "minecraft:nether_quartz_ore",
+    "count": 1
+  }
+}
