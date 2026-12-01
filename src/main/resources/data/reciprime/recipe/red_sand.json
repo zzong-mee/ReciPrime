@@ -1,17 +1,12 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "minecraft:crafting_shapeless",
   "category": "building",
-  "pattern": [
-    "SSS",
-    "SRS",
-    "SSS"
+  "ingredients": [
+    "minecraft:sand",
+    "minecraft:iron_nugget"
   ],
-  "key": {
-    "S": "minecraft:sand",
-    "R": "minecraft:red_dye"
-  },
   "result": {
     "id": "minecraft:red_sand",
-    "count": 8
+    "count": 1
   }
 }

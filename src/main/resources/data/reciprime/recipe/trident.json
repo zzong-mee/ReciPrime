@@ -2,13 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    "PPP",
-    "DBD",
+    "QQQ",
+    "PBP",
     " B "
   ],
   "key": {
+    "Q": "minecraft:quartz",
     "P": "minecraft:prismarine_shard",
-    "D": "minecraft:diamond",
     "B": "minecraft:breeze_rod"
   },
   "result": {

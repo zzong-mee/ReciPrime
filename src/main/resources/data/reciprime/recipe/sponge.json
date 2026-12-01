@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "pattern": [
-    "CWC",
-    "WSW",
-    "CWC"
+    "SCS",
+    "CYC",
+    "SCS"
   ],
   "key": {
-    "C": "minecraft:prismarine_crystals",
-    "W": "minecraft:yellow_wool",
-    "S": "minecraft:prismarine_shard"
+    "S": "minecraft:slime_ball",
+    "C": "minecraft:horn_coral_block",
+    "Y": "minecraft:yellow_dye"
   },
   "result": {
     "id": "minecraft:sponge",
