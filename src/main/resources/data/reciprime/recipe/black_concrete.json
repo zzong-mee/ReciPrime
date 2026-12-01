@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "reciprime:concrete",
+  "pattern": [
+    "PPP",
+    "PWP",
+    "PPP"
+  ],
+  "key": {
+    "P": "minecraft:black_concrete_powder",
+    "W": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "minecraft:black_concrete",
+    "count": 8
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:clay",
+    "minecraft:clay",
+    "minecraft:magma_block"
+  ],
+  "result": {
+    "id": "minecraft:terracotta",
+    "count": 2
+  }
+}
