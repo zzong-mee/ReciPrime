@@ -3,13 +3,12 @@
   "category": "building",
   "pattern": [
     "SCS",
-    "CYC",
+    "C C",
     "SCS"
   ],
   "key": {
     "S": "minecraft:slime_ball",
-    "C": "minecraft:horn_coral_block",
-    "Y": "minecraft:yellow_dye"
+    "C": "minecraft:horn_coral_block"
   },
   "result": {
     "id": "minecraft:sponge",
