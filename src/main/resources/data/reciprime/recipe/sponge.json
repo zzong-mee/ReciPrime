@@ -2,12 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "pattern": [
-    "SCS",
     "C C",
-    "SCS"
+    " C ",
+    "C C"
   ],
   "key": {
-    "S": "minecraft:slime_ball",
     "C": "minecraft:horn_coral_block"
   },
   "result": {
