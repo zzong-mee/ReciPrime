@@ -99,10 +99,12 @@ ReciPrime이라는 이름은 조합법을 뜻하는 **Recipe**와 수학의 프�
     <td align="center" valign="top">
       <b>균사체</b><br>
       <img src="docs/images/recipes/mycelium.png" alt="균사체" width="100%">
+      <br>빨간색 버섯과 갈색 버섯 중 어느 것이든 사용할 수 있습니다.
     </td>
     <td align="center" valign="top">
       <b>뿌리내린 흙</b><br>
       <img src="docs/images/recipes/rooted_dirt.png" alt="뿌리내린 흙" width="100%">
+      <br>진달래와 꽃이 핀 진달래 중 어느 것이든 사용할 수 있습니다.
     </td>
   </tr>
   <tr>
@@ -206,7 +208,7 @@ ReciPrime이라는 이름은 조합법을 뜻하는 **Recipe**와 수학의 프�
     <td width="50%" align="center" valign="top">
       <b>버섯불</b><br>
       <img src="docs/images/recipes/shroomlight_crimson.png" alt="버섯불" width="100%">
-      <br>진홍빛 균과 뒤틀린 균을 혼합할 수 있습니다.
+      <br>진홍빛 균과 뒤틀린 균을 자유롭게 대체하거나 하나의 조합법에 혼합하여 사용할 수 있습니다.
     </td>
   </tr>
   <tr>
@@ -304,6 +306,7 @@ ReciPrime이라는 이름은 조합법을 뜻하는 **Recipe**와 수학의 프�
     <td width="50%" align="center" valign="top">
       <b>실</b><br>
       <img src="docs/images/recipes/string.png" alt="실" width="100%">
+      <br>16가지 색상의 양털 중 어느 것이든 사용할 수 있습니다.
     </td>
     <td width="50%" align="center" valign="top">
       <b>화약</b><br>

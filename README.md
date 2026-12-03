@@ -99,10 +99,12 @@ The name ReciPrime combines **Recipe** with the mathematical prime symbol (′),
     <td align="center" valign="top">
       <b>Mycelium</b><br>
       <img src="docs/images/recipes/mycelium.png" alt="Mycelium" width="100%">
+      <br>Either a red mushroom or a brown mushroom can be used.
     </td>
     <td align="center" valign="top">
       <b>Rooted Dirt</b><br>
       <img src="docs/images/recipes/rooted_dirt.png" alt="Rooted Dirt" width="100%">
+      <br>Either azalea or flowering azalea can be used.
     </td>
   </tr>
   <tr>
@@ -206,7 +208,7 @@ The name ReciPrime combines **Recipe** with the mathematical prime symbol (′),
     <td width="50%" align="center" valign="top">
       <b>Shroomlight</b><br>
       <img src="docs/images/recipes/shroomlight_crimson.png" alt="Shroomlight" width="100%">
-      <br>Crimson and warped fungi may be mixed.
+      <br>Crimson fungus and warped fungus can be used interchangeably or mixed in the same recipe.
     </td>
   </tr>
   <tr>
@@ -304,6 +306,7 @@ The name ReciPrime combines **Recipe** with the mathematical prime symbol (′),
     <td width="50%" align="center" valign="top">
       <b>String</b><br>
       <img src="docs/images/recipes/string.png" alt="String" width="100%">
+      <br>Wool of any of the 16 colors can be used.
     </td>
     <td width="50%" align="center" valign="top">
       <b>Gunpowder</b><br>
