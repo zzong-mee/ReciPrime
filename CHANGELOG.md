@@ -4,6 +4,29 @@ Release history for **ReciPrime** (formerly Sulfur Gunpowder). For downloadable 
 
 **ReciPrime**(구 Sulfur Gunpowder)의 버전별 변경 내역입니다. 배포 파일은 [GitHub Releases](https://github.com/zzong-mee/ReciPrime/releases)에서 다운로드할 수 있습니다.
 
+## v2.2.0 — Overworld Expansion / 오버월드 확장
+
+### Added / 추가
+
+- Added 74 recipes: 7 building, 18 colored, 29 natural, 5 functional, 4 tools, 9 combat and 2 ingredient recipes.
+- Added recipe book unlocks and mushroom and azalea ingredient tags.
+- 건축 7개, 색깔 18개, 자연 29개, 기능 5개, 도구 4개, 전투 9개, 재료 2개 등 총 74개의 조합법을 추가했습니다.
+- 레시피북 해금 및 버섯과 진달래 재료 태그를 추가했습니다.
+
+### Changed / 변경
+
+- Replaced Ghast Tear crafting with soul sand, gunpowder and blue ice; removed the second orientation and obsolete crafting remainder mixins.
+- Expanded to 84 recipes for 84 vanilla items.
+- Updated both READMEs with 47 representative previews and retained all 85 screenshots.
+- 가스트 눈물 조합법을 영혼 모래, 화약, 푸른 얼음으로 변경하고 회전 조합법 및 불필요한 잔여물 믹스인을 제거했습니다.
+- 바닐라 아이템 84종에 대한 84개의 조합법으로 확장했습니다.
+- 한·영 README에 대표 이미지 47장을 표시하고 전체 이미지 85장을 보관합니다.
+
+### Testing / 테스트
+
+- All 84 recipes passed user-reported in-game crafting tests.
+- 전체 조합법 84개의 인게임 작동을 사용자 테스트로 확인했습니다.
+
 ## v2.1.0 — Nether Expansion / 네더 확장
 
 ### Added / 추가
