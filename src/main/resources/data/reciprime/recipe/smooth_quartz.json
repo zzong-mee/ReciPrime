@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:quartz_block"
+  },
+  "result": {
+    "id": "minecraft:smooth_quartz",
+    "count": 1
+  }
+}

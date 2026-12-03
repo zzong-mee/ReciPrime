@@ -2,22 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    " Q ",
-    "SWS",
-    " Q "
+    "SGS",
+    "GBG",
+    "SGS"
   ],
   "key": {
-    "Q": "minecraft:quartz",
     "S": "minecraft:soul_sand",
-    "W": {
-      "fabric:type": "fabric:components",
-      "base": "minecraft:potion",
-      "components": {
-        "minecraft:potion_contents": {
-          "potion": "minecraft:water"
-        }
-      }
-    }
+    "G": "minecraft:gunpowder",
+    "B": "minecraft:blue_ice"
   },
   "result": {
     "id": "minecraft:ghast_tear",

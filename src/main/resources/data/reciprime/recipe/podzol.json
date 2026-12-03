@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "DDD",
+    "DSD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:dirt",
+    "S": "minecraft:spruce_sapling"
+  },
+  "result": {
+    "id": "minecraft:podzol",
+    "count": 8
+  }
+}

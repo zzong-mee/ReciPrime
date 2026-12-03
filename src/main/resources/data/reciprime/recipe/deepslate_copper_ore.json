@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " M ",
+    "MSM",
+    " M "
+  ],
+  "key": {
+    "M": "minecraft:raw_copper_block",
+    "S": "minecraft:deepslate"
+  },
+  "result": {
+    "id": "minecraft:deepslate_copper_ore",
+    "count": 1
+  }
+}

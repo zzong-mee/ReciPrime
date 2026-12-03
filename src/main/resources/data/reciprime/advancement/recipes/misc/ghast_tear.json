@@ -1,12 +1,12 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_quartz": {
+    "has_gunpowder": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "minecraft:quartz"
+            "items": "minecraft:gunpowder"
           }
         ]
       }
@@ -14,13 +14,12 @@
   },
   "requirements": [
     [
-      "has_quartz"
+      "has_gunpowder"
     ]
   ],
   "rewards": {
     "recipes": [
-      "reciprime:ghast_tear",
-      "reciprime:ghast_tear_rotated"
+      "reciprime:ghast_tear"
     ]
   }
 }

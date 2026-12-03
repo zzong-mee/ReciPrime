@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:dirt",
+    "#reciprime:azaleas"
+  ],
+  "result": {
+    "id": "minecraft:rooted_dirt",
+    "count": 1
+  }
+}
